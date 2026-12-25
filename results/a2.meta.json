@@ -1,0 +1,553 @@
+{
+  "startup_seconds": 48.019,
+  "boot": {
+    "t": 1798207039.7974167,
+    "gpu_mib": 58984,
+    "loads": {
+      "timestamp": "2026-12-25T13:57:19.796502+00:00",
+      "version": "0.0.0.dev0",
+      "accelerator": "NVIDIA A100-SXM4-80GB",
+      "num_accelerators": 1,
+      "process_start_time": 1798206991.22,
+      "loads": [
+        {
+          "timestamp": 1798207039.7963955,
+          "dp_rank": 0,
+          "num_running_reqs": 0,
+          "num_waiting_reqs": 0,
+          "num_waiting_uncached_tokens": 0,
+          "num_unreceived_reqs": 0,
+          "num_unreceived_uncached_tokens": 0,
+          "num_used_tokens": 0,
+          "num_total_tokens": 0,
+          "num_active_tokens": 0,
+          "num_prealloc_ready_tokens": 0,
+          "max_total_num_tokens": 280323,
+          "max_running_requests": 32,
+          "token_usage": 0.0,
+          "gen_throughput": 0.0,
+          "cache_hit_rate": 0.0,
+          "recent_cache_hit_rate": 0.0,
+          "utilization": 0.0,
+          "total_prefill_uncached_tokens": 78,
+          "total_prefill_busy_us": 624354,
+          "total_received_reqs": 2,
+          "total_received_tokens": 79,
+          "total_storage_prefetch_hit_tokens": null,
+          "total_storage_prefetch_unfulfilled_tokens": null,
+          "total_backuped_tokens": null,
+          "total_backup_dropped_tokens": null,
+          "decode_moments": [
+            6.0,
+            6.0,
+            63248.0,
+            6.0,
+            63248.0,
+            6.0
+          ],
+          "memory": {
+            "weight_gb": 16.52,
+            "kv_cache_gb": 38.497,
+            "graph_gb": 1.504,
+            "token_capacity": 280323
+          },
+          "disaggregation": {
+            "mode": "null",
+            "prefill_bootstrap_queue_reqs": 0,
+            "prefill_inflight_queue_reqs": 0,
+            "decode_prealloc_queue_reqs": 0,
+            "decode_transfer_queue_reqs": 0,
+            "decode_retracted_queue_reqs": 0,
+            "kv_transfer_speed_gb_s": 0.0,
+            "kv_transfer_latency_ms": 0.0,
+            "decode_host_pool_blocked": 0,
+            "decode_host_staged_landed_reqs": 0
+          },
+          "queues": {
+            "waiting": 0,
+            "grammar": 0,
+            "paused": 0,
+            "retracted": 0,
+            "prealloc_ready": 0
+          }
+        }
+      ]
+    }
+  },
+  "order": [
+    [
+      "plain",
+      "isolated",
+      "speculate",
+      10
+    ],
+    [
+      "plain",
+      "shared",
+      "speculate",
+      6
+    ],
+    [
+      "plain",
+      "same_word",
+      "speculate",
+      4
+    ],
+    [
+      "plain",
+      "varied_keys",
+      "speculate",
+      1
+    ],
+    [
+      "plain",
+      "variants",
+      "speculate",
+      6
+    ]
+  ],
+  "warm": {
+    "t": 1798207043.4345057,
+    "gpu_mib": 59276,
+    "loads": {
+      "timestamp": "2026-12-25T13:57:23.433857+00:00",
+      "version": "0.0.0.dev0",
+      "accelerator": "NVIDIA A100-SXM4-80GB",
+      "num_accelerators": 1,
+      "process_start_time": 1798206991.22,
+      "loads": [
+        {
+          "timestamp": 1798207043.4337564,
+          "dp_rank": 0,
+          "num_running_reqs": 0,
+          "num_waiting_reqs": 0,
+          "num_waiting_uncached_tokens": 0,
+          "num_unreceived_reqs": 0,
+          "num_unreceived_uncached_tokens": 0,
+          "num_used_tokens": 0,
+          "num_total_tokens": 0,
+          "num_active_tokens": 0,
+          "num_prealloc_ready_tokens": 0,
+          "max_total_num_tokens": 280323,
+          "max_running_requests": 32,
+          "token_usage": 0.0,
+          "gen_throughput": 0.0,
+          "cache_hit_rate": 0.0,
+          "recent_cache_hit_rate": 0.0,
+          "utilization": 0.0,
+          "total_prefill_uncached_tokens": 4152,
+          "total_prefill_busy_us": 1075637,
+          "total_received_reqs": 5,
+          "total_received_tokens": 4969,
+          "total_storage_prefetch_hit_tokens": null,
+          "total_storage_prefetch_unfulfilled_tokens": null,
+          "total_backuped_tokens": null,
+          "total_backup_dropped_tokens": null,
+          "decode_moments": [
+            33.0,
+            33.0,
+            629587.0,
+            33.0,
+            629587.0,
+            33.0
+          ],
+          "memory": {
+            "weight_gb": 16.52,
+            "kv_cache_gb": 38.497,
+            "graph_gb": 1.504,
+            "token_capacity": 280323
+          },
+          "disaggregation": {
+            "mode": "null",
+            "prefill_bootstrap_queue_reqs": 0,
+            "prefill_inflight_queue_reqs": 0,
+            "decode_prealloc_queue_reqs": 0,
+            "decode_transfer_queue_reqs": 0,
+            "decode_retracted_queue_reqs": 0,
+            "kv_transfer_speed_gb_s": 0.0,
+            "kv_transfer_latency_ms": 0.0,
+            "decode_host_pool_blocked": 0,
+            "decode_host_staged_landed_reqs": 0
+          },
+          "queues": {
+            "waiting": 0,
+            "grammar": 0,
+            "paused": 0,
+            "retracted": 0,
+            "prealloc_ready": 0
+          }
+        }
+      ]
+    }
+  },
+  "a2-plain-speculate-isolated": {
+    "t": 1798207064.3406804,
+    "gpu_mib": 60964,
+    "loads": {
+      "timestamp": "2026-12-25T13:57:44.339946+00:00",
+      "version": "0.0.0.dev0",
+      "accelerator": "NVIDIA A100-SXM4-80GB",
+      "num_accelerators": 1,
+      "process_start_time": 1798206991.22,
+      "loads": [
+        {
+          "timestamp": 1798207064.3397968,
+          "dp_rank": 0,
+          "num_running_reqs": 0,
+          "num_waiting_reqs": 0,
+          "num_waiting_uncached_tokens": 0,
+          "num_unreceived_reqs": 0,
+          "num_unreceived_uncached_tokens": 0,
+          "num_used_tokens": 0,
+          "num_total_tokens": 0,
+          "num_active_tokens": 0,
+          "num_prealloc_ready_tokens": 0,
+          "max_total_num_tokens": 280323,
+          "max_running_requests": 32,
+          "token_usage": 0.0,
+          "gen_throughput": 0.0,
+          "cache_hit_rate": 0.0,
+          "recent_cache_hit_rate": 0.0,
+          "utilization": 0.0,
+          "total_prefill_uncached_tokens": 10377,
+          "total_prefill_busy_us": 4487608,
+          "total_received_reqs": 135,
+          "total_received_tokens": 217797,
+          "total_storage_prefetch_hit_tokens": null,
+          "total_storage_prefetch_unfulfilled_tokens": null,
+          "total_backuped_tokens": null,
+          "total_backup_dropped_tokens": null,
+          "decode_moments": [
+            894.0,
+            1124.0,
+            10606150.0,
+            1584.0,
+            13648160.0,
+            1124.0
+          ],
+          "memory": {
+            "weight_gb": 16.52,
+            "kv_cache_gb": 38.497,
+            "graph_gb": 1.504,
+            "token_capacity": 280323
+          },
+          "disaggregation": {
+            "mode": "null",
+            "prefill_bootstrap_queue_reqs": 0,
+            "prefill_inflight_queue_reqs": 0,
+            "decode_prealloc_queue_reqs": 0,
+            "decode_transfer_queue_reqs": 0,
+            "decode_retracted_queue_reqs": 0,
+            "kv_transfer_speed_gb_s": 0.0,
+            "kv_transfer_latency_ms": 0.0,
+            "decode_host_pool_blocked": 0,
+            "decode_host_staged_landed_reqs": 0
+          },
+          "queues": {
+            "waiting": 0,
+            "grammar": 0,
+            "paused": 0,
+            "retracted": 0,
+            "prealloc_ready": 0
+          }
+        }
+      ]
+    }
+  },
+  "a2-plain-speculate-shared": {
+    "t": 1798207078.4423583,
+    "gpu_mib": 62350,
+    "loads": {
+      "timestamp": "2026-12-25T13:57:58.441444+00:00",
+      "version": "0.0.0.dev0",
+      "accelerator": "NVIDIA A100-SXM4-80GB",
+      "num_accelerators": 1,
+      "process_start_time": 1798206991.22,
+      "loads": [
+        {
+          "timestamp": 1798207078.441327,
+          "dp_rank": 0,
+          "num_running_reqs": 0,
+          "num_waiting_reqs": 0,
+          "num_waiting_uncached_tokens": 0,
+          "num_unreceived_reqs": 0,
+          "num_unreceived_uncached_tokens": 0,
+          "num_used_tokens": 0,
+          "num_total_tokens": 0,
+          "num_active_tokens": 0,
+          "num_prealloc_ready_tokens": 0,
+          "max_total_num_tokens": 280323,
+          "max_running_requests": 32,
+          "token_usage": 0.0,
+          "gen_throughput": 0.0,
+          "cache_hit_rate": 0.0,
+          "recent_cache_hit_rate": 0.0,
+          "utilization": 0.0,
+          "total_prefill_uncached_tokens": 17108,
+          "total_prefill_busy_us": 6782911,
+          "total_received_reqs": 225,
+          "total_received_tokens": 364497,
+          "total_storage_prefetch_hit_tokens": null,
+          "total_storage_prefetch_unfulfilled_tokens": null,
+          "total_backuped_tokens": null,
+          "total_backup_dropped_tokens": null,
+          "decode_moments": [
+            1086.0,
+            1866.0,
+            13063942.0,
+            6016.0,
+            23523733.0,
+            1866.0
+          ],
+          "memory": {
+            "weight_gb": 16.52,
+            "kv_cache_gb": 38.497,
+            "graph_gb": 1.504,
+            "token_capacity": 280323
+          },
+          "disaggregation": {
+            "mode": "null",
+            "prefill_bootstrap_queue_reqs": 0,
+            "prefill_inflight_queue_reqs": 0,
+            "decode_prealloc_queue_reqs": 0,
+            "decode_transfer_queue_reqs": 0,
+            "decode_retracted_queue_reqs": 0,
+            "kv_transfer_speed_gb_s": 0.0,
+            "kv_transfer_latency_ms": 0.0,
+            "decode_host_pool_blocked": 0,
+            "decode_host_staged_landed_reqs": 0
+          },
+          "queues": {
+            "waiting": 0,
+            "grammar": 0,
+            "paused": 0,
+            "retracted": 0,
+            "prealloc_ready": 0
+          }
+        }
+      ]
+    }
+  },
+  "a2-plain-speculate-same_word": {
+    "t": 1798207088.4398434,
+    "gpu_mib": 62990,
+    "loads": {
+      "timestamp": "2026-12-25T13:58:08.439140+00:00",
+      "version": "0.0.0.dev0",
+      "accelerator": "NVIDIA A100-SXM4-80GB",
+      "num_accelerators": 1,
+      "process_start_time": 1798206991.22,
+      "loads": [
+        {
+          "timestamp": 1798207088.4389737,
+          "dp_rank": 0,
+          "num_running_reqs": 0,
+          "num_waiting_reqs": 0,
+          "num_waiting_uncached_tokens": 0,
+          "num_unreceived_reqs": 0,
+          "num_unreceived_uncached_tokens": 0,
+          "num_used_tokens": 0,
+          "num_total_tokens": 0,
+          "num_active_tokens": 0,
+          "num_prealloc_ready_tokens": 0,
+          "max_total_num_tokens": 280323,
+          "max_running_requests": 32,
+          "token_usage": 0.0,
+          "gen_throughput": 0.0,
+          "cache_hit_rate": 0.0,
+          "recent_cache_hit_rate": 0.0,
+          "utilization": 0.0,
+          "total_prefill_uncached_tokens": 18047,
+          "total_prefill_busy_us": 8007843,
+          "total_received_reqs": 277,
+          "total_received_tokens": 449621,
+          "total_storage_prefetch_hit_tokens": null,
+          "total_storage_prefetch_unfulfilled_tokens": null,
+          "total_backuped_tokens": null,
+          "total_backup_dropped_tokens": null,
+          "decode_moments": [
+            1425.0,
+            2273.0,
+            16901759.0,
+            6559.0,
+            28263555.0,
+            2273.0
+          ],
+          "memory": {
+            "weight_gb": 16.52,
+            "kv_cache_gb": 38.497,
+            "graph_gb": 1.504,
+            "token_capacity": 280323
+          },
+          "disaggregation": {
+            "mode": "null",
+            "prefill_bootstrap_queue_reqs": 0,
+            "prefill_inflight_queue_reqs": 0,
+            "decode_prealloc_queue_reqs": 0,
+            "decode_transfer_queue_reqs": 0,
+            "decode_retracted_queue_reqs": 0,
+            "kv_transfer_speed_gb_s": 0.0,
+            "kv_transfer_latency_ms": 0.0,
+            "decode_host_pool_blocked": 0,
+            "decode_host_staged_landed_reqs": 0
+          },
+          "queues": {
+            "waiting": 0,
+            "grammar": 0,
+            "paused": 0,
+            "retracted": 0,
+            "prealloc_ready": 0
+          }
+        }
+      ]
+    }
+  },
+  "a2-plain-speculate-varied_keys": {
+    "t": 1798207092.9325297,
+    "gpu_mib": 63270,
+    "loads": {
+      "timestamp": "2026-12-25T13:58:12.931731+00:00",
+      "version": "0.0.0.dev0",
+      "accelerator": "NVIDIA A100-SXM4-80GB",
+      "num_accelerators": 1,
+      "process_start_time": 1798206991.22,
+      "loads": [
+        {
+          "timestamp": 1798207092.931497,
+          "dp_rank": 0,
+          "num_running_reqs": 0,
+          "num_waiting_reqs": 0,
+          "num_waiting_uncached_tokens": 0,
+          "num_unreceived_reqs": 0,
+          "num_unreceived_uncached_tokens": 0,
+          "num_used_tokens": 0,
+          "num_total_tokens": 0,
+          "num_active_tokens": 0,
+          "num_prealloc_ready_tokens": 0,
+          "max_total_num_tokens": 280323,
+          "max_running_requests": 32,
+          "token_usage": 0.0,
+          "gen_throughput": 0.0,
+          "cache_hit_rate": 0.0,
+          "recent_cache_hit_rate": 0.0,
+          "utilization": 0.0,
+          "total_prefill_uncached_tokens": 19448,
+          "total_prefill_busy_us": 8545142,
+          "total_received_reqs": 299,
+          "total_received_tokens": 486843,
+          "total_storage_prefetch_hit_tokens": null,
+          "total_storage_prefetch_unfulfilled_tokens": null,
+          "total_backuped_tokens": null,
+          "total_backup_dropped_tokens": null,
+          "decode_moments": [
+            1529.0,
+            2394.0,
+            18095592.0,
+            6714.0,
+            29686537.0,
+            2394.0
+          ],
+          "memory": {
+            "weight_gb": 16.52,
+            "kv_cache_gb": 38.497,
+            "graph_gb": 1.504,
+            "token_capacity": 280323
+          },
+          "disaggregation": {
+            "mode": "null",
+            "prefill_bootstrap_queue_reqs": 0,
+            "prefill_inflight_queue_reqs": 0,
+            "decode_prealloc_queue_reqs": 0,
+            "decode_transfer_queue_reqs": 0,
+            "decode_retracted_queue_reqs": 0,
+            "kv_transfer_speed_gb_s": 0.0,
+            "kv_transfer_latency_ms": 0.0,
+            "decode_host_pool_blocked": 0,
+            "decode_host_staged_landed_reqs": 0
+          },
+          "queues": {
+            "waiting": 0,
+            "grammar": 0,
+            "paused": 0,
+            "retracted": 0,
+            "prealloc_ready": 0
+          }
+        }
+      ]
+    }
+  },
+  "a2-plain-speculate-variants": {
+    "t": 1798207107.7375932,
+    "gpu_mib": 64490,
+    "loads": {
+      "timestamp": "2026-12-25T13:58:27.736883+00:00",
+      "version": "0.0.0.dev0",
+      "accelerator": "NVIDIA A100-SXM4-80GB",
+      "num_accelerators": 1,
+      "process_start_time": 1798206991.22,
+      "loads": [
+        {
+          "timestamp": 1798207107.736774,
+          "dp_rank": 0,
+          "num_running_reqs": 0,
+          "num_waiting_reqs": 0,
+          "num_waiting_uncached_tokens": 0,
+          "num_unreceived_reqs": 0,
+          "num_unreceived_uncached_tokens": 0,
+          "num_used_tokens": 0,
+          "num_total_tokens": 0,
+          "num_active_tokens": 0,
+          "num_prealloc_ready_tokens": 0,
+          "max_total_num_tokens": 280323,
+          "max_running_requests": 32,
+          "token_usage": 0.0,
+          "gen_throughput": 0.0,
+          "cache_hit_rate": 0.0,
+          "recent_cache_hit_rate": 0.0,
+          "utilization": 0.0,
+          "total_prefill_uncached_tokens": 31318,
+          "total_prefill_busy_us": 11254487,
+          "total_received_reqs": 390,
+          "total_received_tokens": 659103,
+          "total_storage_prefetch_hit_tokens": null,
+          "total_storage_prefetch_unfulfilled_tokens": null,
+          "total_backuped_tokens": null,
+          "total_backup_dropped_tokens": null,
+          "decode_moments": [
+            2040.0,
+            3043.0,
+            24357064.0,
+            7639.0,
+            37799418.0,
+            3043.0
+          ],
+          "memory": {
+            "weight_gb": 16.52,
+            "kv_cache_gb": 38.497,
+            "graph_gb": 1.504,
+            "token_capacity": 280323
+          },
+          "disaggregation": {
+            "mode": "null",
+            "prefill_bootstrap_queue_reqs": 0,
+            "prefill_inflight_queue_reqs": 0,
+            "decode_prealloc_queue_reqs": 0,
+            "decode_transfer_queue_reqs": 0,
+            "decode_retracted_queue_reqs": 0,
+            "kv_transfer_speed_gb_s": 0.0,
+            "kv_transfer_latency_ms": 0.0,
+            "decode_host_pool_blocked": 0,
+            "decode_host_staged_landed_reqs": 0
+          },
+          "queues": {
+            "waiting": 0,
+            "grammar": 0,
+            "paused": 0,
+            "retracted": 0,
+            "prealloc_ready": 0
+          }
+        }
+      ]
+    }
+  }
+}
